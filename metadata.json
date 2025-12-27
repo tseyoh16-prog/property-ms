@@ -1,0 +1,7 @@
+{
+  "name": "EstateFlow Pro - Property Management System",
+  "description": "A comprehensive React-based Property Management System with role-based access control (Admin, Agent, Builder, User), property CRUD, search filters, and AI-powered description generation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
